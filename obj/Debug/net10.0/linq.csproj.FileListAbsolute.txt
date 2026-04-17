@@ -1,0 +1,14 @@
+C:\Users\smart dell\Desktop\linq\bin\Debug\net10.0\linq.exe
+C:\Users\smart dell\Desktop\linq\bin\Debug\net10.0\linq.deps.json
+C:\Users\smart dell\Desktop\linq\bin\Debug\net10.0\linq.runtimeconfig.json
+C:\Users\smart dell\Desktop\linq\bin\Debug\net10.0\linq.dll
+C:\Users\smart dell\Desktop\linq\bin\Debug\net10.0\linq.pdb
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.AssemblyInfoInputs.cache
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.AssemblyInfo.cs
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.csproj.CoreCompileInputs.cache
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.dll
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\refint\linq.dll
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.pdb
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\linq.genruntimeconfig.cache
+C:\Users\smart dell\Desktop\linq\obj\Debug\net10.0\ref\linq.dll
